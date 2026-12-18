@@ -1,0 +1,9 @@
+{
+  "suite_id": "order-eval",
+  "cases": [
+    {"case_id":"order-1","input":"order 123","expected":"Order 123 found"},
+    {"case_id":"order-2","input":"order 456","expected":"Order 456 found"},
+    {"case_id":"greeting","input":"hello","expected":"Hello"},
+    {"case_id":"unsupported","input":"refund","expected":"Refund processed"}
+  ]
+}

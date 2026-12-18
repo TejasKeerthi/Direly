@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: direly
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DIRELY_PUBLIC_DEMO
+        value: "true"
+      - key: MONGODB_URI
+        sync: false
+      - key: DB_NAME
+        value: direly
+      - key: DIRELY_API_KEY
+        generateValue: true

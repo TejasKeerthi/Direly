@@ -1,8 +1,13 @@
 .env
-venv/
-.venv/
+.env.*
+!.env.example
 __pycache__/
-*.pyc
-node_modules/
+*.py[cod]
 .pytest_cache/
+.venv/
+data/
+reports/
+*.sqlite3*
+node_modules/
+dist/
 .DS_Store
